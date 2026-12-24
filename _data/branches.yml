@@ -42,8 +42,8 @@ release-0.7:
       has_erlang: true
       label: P4 Pre + C6
       suffix: p4_pre_c6
-  published_at: 2026-12-24T11:30:36Z
-  sha: 9a2fe254f0e624217c64f5a131543ef63c33f54d
+  published_at: 2026-12-24T17:37:43Z
+  sha: b77156357967e87576598e10edb8c0d8441ed6a2
   supported_boards:
     - ESP32
     - ESP32-C2
