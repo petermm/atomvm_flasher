@@ -13,6 +13,6 @@
   "name": "AtomVM-esp32p4_pre_c6-elixir",
   "new_install_improv_wait_time": 0,
   "new_install_prompt_erase": true,
-  "published_at": "2026-12-23T12:24:01Z",
-  "version": "60bb9b9602d8b7423617168dc65a83b00ebe7676"
+  "published_at": "2026-12-24T11:30:36Z",
+  "version": "9a2fe254f0e624217c64f5a131543ef63c33f54d"
 }
